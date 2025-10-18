@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>DevTech Academy - Gerenciamento de Alunos</title>
+</head>
+<body>
+<h1> DevTech Academy - Sistema de Alunos</h1>
+
+<h2>Cadastro de Alunos</h2>
+<form id="formAluno">
+    <label>Nome: <input type="text" id="nome" required></label><br>
+    <label>Idade: <input type="number" id="idade" required min="0"></label><br>
+    <label>Curso:
+        <select id="curso" required>
+            <option value="">Selecione</option>
+            <option>JavaScript</option>
+            <option>Python</option>
+            <option>Java</option>
+        </select>
+    </label><br>
+    <label>Nota Final: <input type="number" id="notaFinal" required min="0" max="10" step="0.1"></label><br><br>
+    <button type="submit" id="btnCadastrar">Cadastrar</button>
+</form>
+
+<h2>Lista de Alunos</h2>
+<table id="tabelaAlunos" style="border: 1px solid black;">
+
+    <thead>
+    <tr>
+        <th>Nome</th>
+        <th>Idade</th>
+        <th>Curso</th>
+        <th>Nota Final</th>
+        <th>Aprovado?</th>
+        <th>Ações</th>
+    </tr>
+    </thead>
+    <tbody></tbody>
+</table>
+
+<h2>Relatórios</h2>
+<button id="btnAprovados">Listar Aprovados</button>
+<button id="btnMediaNotas">Média das Notas</button>
+<button id="btnMediaIdades">Média das Idades</button>
+<button id="btnAlfabetica">Nomes em Ordem Alfabética</button>
+<button id="btnPorCurso">Quantidade por Curso</button>
+
+<div id="relatorios" style="margin-top:16px;"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
